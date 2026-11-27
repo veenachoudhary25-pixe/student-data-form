@@ -1,0 +1,64 @@
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #f2f4f8;
+}
+
+
+.area {
+    width: 500px;
+    min-height: 500px;
+    padding: 30px;
+    margin: 90px auto;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgb(142, 157, 158);
+    box-sizing: border-box;
+}
+
+
+.area h1 {
+    text-align: center;
+    color: #333;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.area label {
+    display: inline-block;
+    width: 150px;
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+
+.area input {
+    width: 220px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Input Focus */
+.area input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.area button {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-left: 154px;
+    font-size: 15px;
+}
+
+.area button:hover {
+    background-color: #2346a7;
+}
