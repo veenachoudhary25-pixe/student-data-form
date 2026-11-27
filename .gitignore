@@ -1,0 +1,9 @@
+service_account.json
+
+student_data.json
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+
